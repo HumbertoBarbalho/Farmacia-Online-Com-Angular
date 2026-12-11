@@ -1,0 +1,46 @@
+{
+  "produtos": [
+    {
+      "name": "Dorflex em Comprimidos c/4",
+      "description": "Remedio para dor em Capsulas",
+      "preco": 5,
+      "category": "Remedios",
+      "id": 1
+    },
+    {
+      "name": "Prednisona 20mg",
+      "description": "Medicamento Genérico\nA prednisona é um medicamento corticosteroide (glicocorticoide) potente usado para reduzir inflamações intensas e diminuir a atividade do sistema imunológico. No Brasil, a venda é feita sob prescrição médica (tarja vermelha)",
+      "preco": 10,
+      "category": "Remedios",
+      "id": 3
+    },
+    {
+      "name": "Decongex",
+      "description": "O Decongex é um medicamento de venda livre fabricado pelo laboratório Aché, usado para aliviar congestão nasal e coriza associados a gripes, resfriados, rinite e sinusite",
+      "preco": 10,
+      "category": "Remedios",
+      "id": 4
+    },
+    {
+      "name": "Vitamina C Laranja",
+      "description": "Vitaxon C + Zinco",
+      "preco": 11,
+      "category": "Vitaminas",
+      "id": 6
+    },
+    {
+      "name": "Picole de Manga",
+      "description": "É de Manga",
+      "preco": 5,
+      "category": "Lanches",
+      "id": 7
+    },
+    {
+      "name": "dasdsad",
+      "description": "asfsaf",
+      "preco": 64,
+      "category": "Lanches",
+      "id": 8
+    }
+  ]
+}

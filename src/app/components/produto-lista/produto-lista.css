@@ -1,0 +1,23 @@
+:host {
+  display: block;
+  background: #1e1e1e;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+table {
+  width: 100%;
+  margin-top: 8px;
+}
+
+th.mat-mdc-header-cell {
+  background-color: #2b1212 !important;
+  color: #ff8a80 !important;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+tr.mat-mdc-row:hover {
+  background-color: #252525;
+}
